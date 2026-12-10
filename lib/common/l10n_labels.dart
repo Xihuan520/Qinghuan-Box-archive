@@ -144,6 +144,7 @@ extension LocaleL10n on Locale {
       'ja' => appLocalizations.ja,
       'ko' => appLocalizations.ko,
       'ru' => appLocalizations.ru,
+      'ar' => appLocalizations.ar,
       'zh' => appLocalizations.zhCN,
       final code => code,
     };
