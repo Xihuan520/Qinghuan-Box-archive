@@ -1236,5 +1236,8 @@
   "selectHttpRequestHint": "リクエスト、レスポンス、所要時間がここに表示されます",
   "httpConditionShows": "{count} 件のリクエストに絞り込みます",
   "httpConditionValuesIn": "現在のリクエストの{field}",
-  "httpConditionTip": "同じフィールドの条件はいずれか一つ、異なるフィールドの条件はすべてに一致します。"
+  "httpConditionTip": "同じフィールドの条件はいずれか一つ、異なるフィールドの条件はすべてに一致します。",
+  "feedback": "Report an issue",
+  "modifiedBy": "Modified by Xihuan520",
+  "forkNotice": "This app is a modified version of FlClash by chen08209, licensed under GPL-3.0. Copyright in the Clash.Meta core, icons and other third-party components belongs to their respective authors. The modified source is published on GitHub."
 }

@@ -147,6 +147,9 @@ class AppLocalizationsFr extends AppLocalizations {
   String get zhCN => 'Chinois simplifié';
 
   @override
+  String get ar => 'Arabe';
+
+  @override
   String get theme => 'Thème';
 
   @override
@@ -4338,4 +4341,14 @@ class AppLocalizationsFr extends AppLocalizations {
   @override
   String get httpConditionTip =>
       'Les conditions d’un même champ en demandent une seule, celles de champs différents toutes.';
+
+  @override
+  String get feedback => 'Report an issue';
+
+  @override
+  String get modifiedBy => 'Modified by Xihuan520';
+
+  @override
+  String get forkNotice =>
+      'This app is a modified version of FlClash by chen08209, licensed under GPL-3.0. Copyright in the Clash.Meta core, icons and other third-party components belongs to their respective authors. The modified source is published on GitHub.';
 }

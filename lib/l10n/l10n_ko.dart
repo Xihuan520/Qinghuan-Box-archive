@@ -147,6 +147,9 @@ class AppLocalizationsKo extends AppLocalizations {
   String get zhCN => '중국어 간체';
 
   @override
+  String get ar => '아랍어';
+
+  @override
   String get theme => '테마';
 
   @override
@@ -4161,4 +4164,14 @@ class AppLocalizationsKo extends AppLocalizations {
   @override
   String get httpConditionTip =>
       '같은 필드의 조건은 하나만 맞으면 되고, 다른 필드의 조건은 모두 맞아야 합니다.';
+
+  @override
+  String get feedback => 'Report an issue';
+
+  @override
+  String get modifiedBy => 'Modified by Xihuan520';
+
+  @override
+  String get forkNotice =>
+      'This app is a modified version of FlClash by chen08209, licensed under GPL-3.0. Copyright in the Clash.Meta core, icons and other third-party components belongs to their respective authors. The modified source is published on GitHub.';
 }

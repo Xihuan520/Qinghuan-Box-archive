@@ -147,6 +147,9 @@ class AppLocalizationsRu extends AppLocalizations {
   String get zhCN => 'Упрощённый китайский';
 
   @override
+  String get ar => 'Арабский';
+
+  @override
   String get theme => 'Тема';
 
   @override
@@ -207,7 +210,7 @@ class AppLocalizationsRu extends AppLocalizations {
       'Без проверки TLS-сертификатов подписки и резервные копии уязвимы для атаки «человек посередине».';
 
   @override
-  String get accessControl => 'Контроль доступа';
+  String get accessControl => 'Маршрутизация приложений';
 
   @override
   String get edit => 'Редактировать';
@@ -415,7 +418,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get desc =>
-      'Многоплатформенный прокси-клиент на основе ClashMeta: простой и удобный, с открытым исходным кодом и без рекламы.';
+      'Молодёжный набор открытых инструментов для прокси: маршрутизация по правилам, управление подписками, маршрутизация по приложениям и просмотр запросов — всё локально. Без рекламы и сбора данных. На ядре Clash.Meta (mihomo), GPL-3.0; модифицировано из FlClash пользователем Xihuan520.';
 
   @override
   String get startVpn => 'Запуск VPN…';
@@ -545,7 +548,7 @@ class AppLocalizationsRu extends AppLocalizations {
   String get geodataLoader => 'Geo: экономия памяти';
 
   @override
-  String get requests => 'Запросы';
+  String get requests => 'Журнал запросов';
 
   @override
   String get recentRequests => 'Последние запросы';
@@ -874,7 +877,7 @@ class AppLocalizationsRu extends AppLocalizations {
   String get externalLink => 'Внешняя ссылка';
 
   @override
-  String get otherContributors => 'Другие участники';
+  String get otherContributors => 'Благодарности открытого ПО';
 
   @override
   String get appIconDesign => 'Дизайн значка приложения';
@@ -1502,7 +1505,7 @@ class AppLocalizationsRu extends AppLocalizations {
   String get none => 'Нет';
 
   @override
-  String get advancedConfig => 'Расширенная конфигурация';
+  String get advancedConfig => 'Расширенные настройки';
 
   @override
   String get addRule => 'Добавить правило';
@@ -4285,4 +4288,14 @@ class AppLocalizationsRu extends AppLocalizations {
   @override
   String get httpConditionTip =>
       'Условия по одному полю объединяются через «или», по разным полям — через «и».';
+
+  @override
+  String get feedback => 'Сообщить о проблеме';
+
+  @override
+  String get modifiedBy => 'Изменено Xihuan520';
+
+  @override
+  String get forkNotice =>
+      'Это модифицированная версия FlClash от chen08209, лицензированная по GPL-3.0. Авторские права на ядро Clash.Meta, значки и другие сторонние компоненты принадлежат их владельцам. Изменённый исходный код опубликован на GitHub.';
 }

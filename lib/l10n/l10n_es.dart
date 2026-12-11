@@ -33,7 +33,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get profiles => 'Perfiles';
 
   @override
-  String get tools => 'Herramientas';
+  String get tools => 'Caja de herramientas';
 
   @override
   String get logs => 'Registros';
@@ -147,6 +147,9 @@ class AppLocalizationsEs extends AppLocalizations {
   String get zhCN => 'Chino simplificado';
 
   @override
+  String get ar => 'Árabe';
+
+  @override
   String get theme => 'Tema';
 
   @override
@@ -207,7 +210,7 @@ class AppLocalizationsEs extends AppLocalizations {
       'Con la verificación TLS desactivada, las suscripciones y las copias de seguridad quedan expuestas a ataques de intermediario.';
 
   @override
-  String get accessControl => 'Control de acceso';
+  String get accessControl => 'Enrutamiento de apps';
 
   @override
   String get edit => 'Editar';
@@ -423,7 +426,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get desc =>
-      'Un cliente proxy multiplataforma basado en ClashMeta, sencillo de usar, de código abierto y sin anuncios.';
+      'Una caja de herramientas de proxy de código abierto pensada para jóvenes: enrutamiento por reglas, gestión de suscripciones, enrutamiento por apps e inspección de solicitudes, todo local. Sin anuncios ni recopilación de datos. Basada en el núcleo Clash.Meta (mihomo) bajo GPL-3.0, modificada de FlClash por Xihuan520.';
 
   @override
   String get startVpn => 'Iniciando VPN…';
@@ -556,7 +559,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get geodataLoader => 'Modo geo de poca memoria';
 
   @override
-  String get requests => 'Solicitudes';
+  String get requests => 'Registro de solicitudes';
 
   @override
   String get recentRequests => 'Solicitudes recientes';
@@ -885,7 +888,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get externalLink => 'Enlace externo';
 
   @override
-  String get otherContributors => 'Otros colaboradores';
+  String get otherContributors => 'Créditos de código abierto';
 
   @override
   String get appIconDesign => 'Diseño del icono de la app';
@@ -1520,7 +1523,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get none => 'Ninguno';
 
   @override
-  String get advancedConfig => 'Configuración avanzada';
+  String get advancedConfig => 'Ajustes avanzados';
 
   @override
   String get addRule => 'Añadir regla';
@@ -4335,4 +4338,14 @@ class AppLocalizationsEs extends AppLocalizations {
   @override
   String get httpConditionTip =>
       'Las condiciones de un mismo campo se cumplen con una de ellas; las de campos distintos, todas.';
+
+  @override
+  String get feedback => 'Reportar un problema';
+
+  @override
+  String get modifiedBy => 'Modificado por Xihuan520';
+
+  @override
+  String get forkNotice =>
+      'Esta aplicación es una versión modificada de FlClash de chen08209, licenciada bajo GPL-3.0. Los derechos del núcleo Clash.Meta, los iconos y otros componentes de terceros pertenecen a sus respectivos autores. El código fuente modificado está publicado en GitHub.';
 }

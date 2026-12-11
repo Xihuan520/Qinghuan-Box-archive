@@ -33,7 +33,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get profiles => 'Profiles';
 
   @override
-  String get tools => 'Tools';
+  String get tools => 'Toolbox';
 
   @override
   String get logs => 'Logs';
@@ -147,6 +147,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get zhCN => 'Simplified Chinese';
 
   @override
+  String get ar => 'Arabic';
+
+  @override
   String get theme => 'Theme';
 
   @override
@@ -205,7 +208,7 @@ class AppLocalizationsEn extends AppLocalizations {
       'With TLS verification off, subscriptions and backups are open to man-in-the-middle attacks.';
 
   @override
-  String get accessControl => 'Access control';
+  String get accessControl => 'App routing';
 
   @override
   String get edit => 'Edit';
@@ -416,7 +419,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get desc =>
-      'A multi-platform proxy client based on ClashMeta, simple and easy to use, open-source and ad-free.';
+      'A youthful open-source proxy toolbox: rule routing, subscription management, per-app routing and request inspection, all running locally. Ad-free and data-free. Built on the Clash.Meta (mihomo) core under GPL-3.0, modified from FlClash by Xihuan520.';
 
   @override
   String get startVpn => 'Starting VPN…';
@@ -547,7 +550,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get geodataLoader => 'Geo low-memory mode';
 
   @override
-  String get requests => 'Requests';
+  String get requests => 'Request log';
 
   @override
   String get recentRequests => 'Recent requests';
@@ -874,7 +877,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get externalLink => 'External link';
 
   @override
-  String get otherContributors => 'Other contributors';
+  String get otherContributors => 'Open-source credits';
 
   @override
   String get appIconDesign => 'App icon design';
@@ -1182,81 +1185,81 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get disclaimerDesc =>
-      'Before using FlClash (\"the Software\"), please read this statement carefully and make sure you understand it. Tapping \"Agree\" means you have read and understood what follows. If you do not want to continue, tap \"Exit\".';
+      'Welcome to QingBox. Take a minute to read this statement before using the app. Tapping \"Agree\" means you have read and understood it. If you would rather not continue, tap \"Exit\".';
 
   @override
-  String get disclaimerSoftwareTitle => 'Nature of the software';
+  String get disclaimerSoftwareTitle => 'What this is';
 
   @override
   String get disclaimerSoftwareContent =>
-      'The Software is an open-source network proxy client built on the Clash.Meta (mihomo) core. It only provides local tooling such as configuration management, rule-based routing, and traffic forwarding.';
+      'QingBox is an open-source network proxy client built on the Clash.Meta (mihomo) core. It only provides local tooling such as configuration management, rule-based routing and traffic forwarding.';
 
   @override
   String get disclaimerNoServiceStatement =>
-      'The Software itself does not provide any proxy server, node, subscription, or network access service, and has no partnership, agency, or guarantee relationship with any provider of such services.';
+      'QingBox does not provide any proxy server, node, subscription or network access service, and does not guarantee any third-party service.';
 
   @override
-  String get disclaimerUsageTitle => 'About use';
+  String get disclaimerUsageTitle => 'How to use it';
 
   @override
   String get disclaimerUsageContent =>
-      'Any commercial activity anyone carries out with the Software, including paid distribution, bundled sales, or use as part of a commercial service, is unrelated to the Software\'s developers, who do not endorse, support, or guarantee it.\n\nYou are responsible for complying with the laws where you live, and you bear the consequences of any unlawful use of the Software.';
+      'You may use, study and modify this software freely, but any commercial activity based on it—including paid distribution, bundled sales or use as part of a commercial service—is unrelated to the developers, who do not endorse, support or guarantee it.\n\nYou are responsible for complying with the laws of your country or region; you bear the consequences of any illegal use.';
 
   @override
   String get disclaimerResponsibilityTitle => 'Your responsibility';
 
   @override
   String get disclaimerResponsibilityContent =>
-      'You are responsible for making sure that using the Software is lawful where you live, and you alone bear the legal responsibility for everything you do with it and its consequences.\n\nThe subscriptions, nodes, and configurations you import are your own choice. Whether their source is lawful, their content is safe, and their service is reliable is a matter between you and their providers.';
+      'Make sure using this software is lawful where you live, and you alone bear legal responsibility for all your actions and their consequences.\n\nThe subscriptions, nodes and configurations you import are your own choice. Whether their source is lawful, their content safe or their service stable is up to you and the relevant providers.';
 
   @override
   String get disclaimerThirdPartyTitle => 'Third-party content';
 
   @override
   String get disclaimerThirdPartyContent =>
-      'Subscription links, configuration files, rule sets, scripts, external resources, and external links are all provided by third parties. The developers cannot and do not review or guarantee their legality, accuracy, security, or availability.\n\nAny data leak, financial loss, account ban, or other loss caused by third-party content is to be settled between you and the third party; the developers bear no responsibility for it.';
+      'Subscription links, configuration files, rule sets, scripts, external resources and links are provided by third parties. The developers cannot and do not review or guarantee their legality, accuracy, security or availability.\n\nData leaks, financial loss, account bans or other damage caused by third-party content are settled between you and the third party; the developers accept no liability.';
 
   @override
   String get disclaimerWarrantyTitle => 'No warranty';
 
   @override
   String get disclaimerWarrantyContent =>
-      'The Software is provided \"as is\" and \"as available\", without warranty of any kind, express or implied, including but not limited to warranties of merchantability, fitness for a particular purpose, non-infringement, uninterrupted availability, freedom from errors, or freedom from security vulnerabilities.\n\nThe developers do not guarantee that the Software will meet your needs or that it will run without interruption or error.';
+      'The software is provided \"as is\" and \"as available\", without any express or implied warranty, including merchantability, fitness for a particular purpose, non-infringement, uninterrupted availability, freedom from errors or security vulnerabilities.\n\nThe developers do not guarantee it meets every need or that it will run without interruption or error.';
 
   @override
   String get disclaimerLiabilityTitle => 'Limitation of liability';
 
   @override
   String get disclaimerLiabilityContent =>
-      'To the maximum extent permitted by applicable law, neither the developers nor any contributor shall be liable for any direct, indirect, incidental, special, punitive, or consequential damages arising from the use of or inability to use the Software, including but not limited to data loss, device damage, network failures, business interruption, lost profits, or any resulting legal dispute, even if advised of the possibility of such damages.';
+      'To the maximum extent permitted by law, the developers and all contributors are not liable for any direct, indirect, incidental, special, punitive or consequential damages arising from the use of or inability to use the software, including data loss, device damage, network failure, business interruption, lost profits or related legal disputes, even if advised of the possibility.';
 
   @override
-  String get disclaimerPrivacyTitle => 'Data collection and privacy';
+  String get disclaimerPrivacyTitle => 'Privacy and data';
 
   @override
   String get disclaimerPrivacyContent =>
-      'The Software does not collect or upload your subscription URLs, node details, configuration content, visited websites, connection records, traffic content, or logs. This data stays on your device and the developers have no access to it.\n\nThe Software only reaches the network when you use a feature that needs it, such as fetching the subscription URL you provided when updating a profile, or contacting GitHub when checking for updates.\n\nThe Software includes no analytics or crash reporting service on any platform.';
+      'The software does not collect or upload your subscription URLs, node details, configuration content, visited websites, connection records, traffic content or logs. This data stays on your device and the developers cannot access it.\n\nIt only reaches the network when you use a feature, such as fetching a subscription you provided or checking for updates on GitHub.\n\nNo analytics or crash-reporting services are integrated on any platform.';
 
   @override
   String get disclaimerLicenseTitle => 'Open-source license';
 
   @override
   String get disclaimerLicenseContent =>
-      'The Software is open source under the GPL-3.0 license. Under that license you may run, study, modify, and distribute it; when you distribute the Software or a modified version, you must provide its source code under GPL-3.0 as well and keep the original copyright notices.\n\nThird-party components in the Software, including the Clash.Meta core, follow their own licenses. The original authors are not responsible for any problem arising from versions modified or distributed by others.';
+      'The software is open source under GPL-3.0. You may run, study, modify and distribute it under that license; when distributing the software or a modified version, you must provide the source code under GPL-3.0 as well and keep the original copyright notices.\n\nThird-party components such as the Clash.Meta core follow their own licenses. Problems caused by a modified or distributed version are unrelated to the original authors.';
 
   @override
-  String get disclaimerChangesTitle => 'Changes to this statement';
+  String get disclaimerChangesTitle => 'Changes';
 
   @override
   String get disclaimerChangesContent =>
-      'This statement may be revised in later releases; each release carries the version that applies to it.';
+      'This statement may be revised with releases; the version bundled with each release applies.';
 
   @override
-  String get disclaimerAcceptTitle => 'Relation to the open-source license';
+  String get disclaimerAcceptTitle => 'Relation to the GPL';
 
   @override
   String get disclaimerAcceptContent =>
-      'This statement explains the nature, risks, and responsibilities of using the Software. It is not an additional term beyond GPL-3.0 and does not limit any right that license grants you, including to run, copy, modify, and distribute the Software. Where the two differ, GPL-3.0 prevails.';
+      'This statement explains the nature, risks and responsibilities of the software. It is not an additional term beyond GPL-3.0 and does not limit any right granted by that license, including running, copying, modifying and distributing. Where the two differ, GPL-3.0 prevails.';
 
   @override
   String get disclaimerRestateTitle => 'Restate the statement';
@@ -1502,7 +1505,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get none => 'None';
 
   @override
-  String get advancedConfig => 'Advanced configuration';
+  String get advancedConfig => 'Advanced settings';
 
   @override
   String get addRule => 'Add rule';
@@ -4288,4 +4291,14 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get httpConditionTip =>
       'Conditions on one field match any of them, on different fields all.';
+
+  @override
+  String get feedback => 'Report an issue';
+
+  @override
+  String get modifiedBy => 'Modified by Xihuan520';
+
+  @override
+  String get forkNotice =>
+      'This app is a modified version of FlClash by chen08209, licensed under GPL-3.0. Copyright in the Clash.Meta core, icons and other third-party components belongs to their respective authors. The modified source is published on GitHub.';
 }

@@ -5,6 +5,7 @@ import 'package:flutter/widgets.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:intl/intl.dart' as intl;
 
+import 'l10n_ar.dart';
 import 'l10n_en.dart';
 import 'l10n_es.dart';
 import 'l10n_fr.dart';
@@ -99,6 +100,7 @@ abstract class AppLocalizations {
 
   /// A list of this localizations delegate's supported locales.
   static const List<Locale> supportedLocales = <Locale>[
+    Locale('ar'),
     Locale('en'),
     Locale('es'),
     Locale('fr'),
@@ -159,7 +161,7 @@ abstract class AppLocalizations {
   /// No description provided for @tools.
   ///
   /// In en, this message translates to:
-  /// **'Tools'**
+  /// **'Toolbox'**
   String get tools;
 
   /// No description provided for @logs.
@@ -384,6 +386,12 @@ abstract class AppLocalizations {
   /// **'Simplified Chinese'**
   String get zhCN;
 
+  /// No description provided for @ar.
+  ///
+  /// In en, this message translates to:
+  /// **'Arabic'**
+  String get ar;
+
   /// No description provided for @theme.
   ///
   /// In en, this message translates to:
@@ -501,7 +509,7 @@ abstract class AppLocalizations {
   /// No description provided for @accessControl.
   ///
   /// In en, this message translates to:
-  /// **'Access control'**
+  /// **'App routing'**
   String get accessControl;
 
   /// No description provided for @edit.
@@ -879,7 +887,7 @@ abstract class AppLocalizations {
   /// No description provided for @desc.
   ///
   /// In en, this message translates to:
-  /// **'A multi-platform proxy client based on ClashMeta, simple and easy to use, open-source and ad-free.'**
+  /// **'A youthful open-source proxy toolbox: rule routing, subscription management, per-app routing and request inspection, all running locally. Ad-free and data-free. Built on the Clash.Meta (mihomo) core under GPL-3.0, modified from FlClash by Xihuan520.'**
   String get desc;
 
   /// No description provided for @startVpn.
@@ -1131,7 +1139,7 @@ abstract class AppLocalizations {
   /// No description provided for @requests.
   ///
   /// In en, this message translates to:
-  /// **'Requests'**
+  /// **'Request log'**
   String get requests;
 
   /// No description provided for @recentRequests.
@@ -1731,7 +1739,7 @@ abstract class AppLocalizations {
   /// No description provided for @otherContributors.
   ///
   /// In en, this message translates to:
-  /// **'Other contributors'**
+  /// **'Open-source credits'**
   String get otherContributors;
 
   /// No description provided for @appIconDesign.
@@ -2331,37 +2339,37 @@ abstract class AppLocalizations {
   /// No description provided for @disclaimerDesc.
   ///
   /// In en, this message translates to:
-  /// **'Before using FlClash (\"the Software\"), please read this statement carefully and make sure you understand it. Tapping \"Agree\" means you have read and understood what follows. If you do not want to continue, tap \"Exit\".'**
+  /// **'Welcome to QingBox. Take a minute to read this statement before using the app. Tapping \"Agree\" means you have read and understood it. If you would rather not continue, tap \"Exit\".'**
   String get disclaimerDesc;
 
   /// No description provided for @disclaimerSoftwareTitle.
   ///
   /// In en, this message translates to:
-  /// **'Nature of the software'**
+  /// **'What this is'**
   String get disclaimerSoftwareTitle;
 
   /// No description provided for @disclaimerSoftwareContent.
   ///
   /// In en, this message translates to:
-  /// **'The Software is an open-source network proxy client built on the Clash.Meta (mihomo) core. It only provides local tooling such as configuration management, rule-based routing, and traffic forwarding.'**
+  /// **'QingBox is an open-source network proxy client built on the Clash.Meta (mihomo) core. It only provides local tooling such as configuration management, rule-based routing and traffic forwarding.'**
   String get disclaimerSoftwareContent;
 
   /// No description provided for @disclaimerNoServiceStatement.
   ///
   /// In en, this message translates to:
-  /// **'The Software itself does not provide any proxy server, node, subscription, or network access service, and has no partnership, agency, or guarantee relationship with any provider of such services.'**
+  /// **'QingBox does not provide any proxy server, node, subscription or network access service, and does not guarantee any third-party service.'**
   String get disclaimerNoServiceStatement;
 
   /// No description provided for @disclaimerUsageTitle.
   ///
   /// In en, this message translates to:
-  /// **'About use'**
+  /// **'How to use it'**
   String get disclaimerUsageTitle;
 
   /// No description provided for @disclaimerUsageContent.
   ///
   /// In en, this message translates to:
-  /// **'Any commercial activity anyone carries out with the Software, including paid distribution, bundled sales, or use as part of a commercial service, is unrelated to the Software\'s developers, who do not endorse, support, or guarantee it.\n\nYou are responsible for complying with the laws where you live, and you bear the consequences of any unlawful use of the Software.'**
+  /// **'You may use, study and modify this software freely, but any commercial activity based on it—including paid distribution, bundled sales or use as part of a commercial service—is unrelated to the developers, who do not endorse, support or guarantee it.\n\nYou are responsible for complying with the laws of your country or region; you bear the consequences of any illegal use.'**
   String get disclaimerUsageContent;
 
   /// No description provided for @disclaimerResponsibilityTitle.
@@ -2373,7 +2381,7 @@ abstract class AppLocalizations {
   /// No description provided for @disclaimerResponsibilityContent.
   ///
   /// In en, this message translates to:
-  /// **'You are responsible for making sure that using the Software is lawful where you live, and you alone bear the legal responsibility for everything you do with it and its consequences.\n\nThe subscriptions, nodes, and configurations you import are your own choice. Whether their source is lawful, their content is safe, and their service is reliable is a matter between you and their providers.'**
+  /// **'Make sure using this software is lawful where you live, and you alone bear legal responsibility for all your actions and their consequences.\n\nThe subscriptions, nodes and configurations you import are your own choice. Whether their source is lawful, their content safe or their service stable is up to you and the relevant providers.'**
   String get disclaimerResponsibilityContent;
 
   /// No description provided for @disclaimerThirdPartyTitle.
@@ -2385,7 +2393,7 @@ abstract class AppLocalizations {
   /// No description provided for @disclaimerThirdPartyContent.
   ///
   /// In en, this message translates to:
-  /// **'Subscription links, configuration files, rule sets, scripts, external resources, and external links are all provided by third parties. The developers cannot and do not review or guarantee their legality, accuracy, security, or availability.\n\nAny data leak, financial loss, account ban, or other loss caused by third-party content is to be settled between you and the third party; the developers bear no responsibility for it.'**
+  /// **'Subscription links, configuration files, rule sets, scripts, external resources and links are provided by third parties. The developers cannot and do not review or guarantee their legality, accuracy, security or availability.\n\nData leaks, financial loss, account bans or other damage caused by third-party content are settled between you and the third party; the developers accept no liability.'**
   String get disclaimerThirdPartyContent;
 
   /// No description provided for @disclaimerWarrantyTitle.
@@ -2397,7 +2405,7 @@ abstract class AppLocalizations {
   /// No description provided for @disclaimerWarrantyContent.
   ///
   /// In en, this message translates to:
-  /// **'The Software is provided \"as is\" and \"as available\", without warranty of any kind, express or implied, including but not limited to warranties of merchantability, fitness for a particular purpose, non-infringement, uninterrupted availability, freedom from errors, or freedom from security vulnerabilities.\n\nThe developers do not guarantee that the Software will meet your needs or that it will run without interruption or error.'**
+  /// **'The software is provided \"as is\" and \"as available\", without any express or implied warranty, including merchantability, fitness for a particular purpose, non-infringement, uninterrupted availability, freedom from errors or security vulnerabilities.\n\nThe developers do not guarantee it meets every need or that it will run without interruption or error.'**
   String get disclaimerWarrantyContent;
 
   /// No description provided for @disclaimerLiabilityTitle.
@@ -2409,19 +2417,19 @@ abstract class AppLocalizations {
   /// No description provided for @disclaimerLiabilityContent.
   ///
   /// In en, this message translates to:
-  /// **'To the maximum extent permitted by applicable law, neither the developers nor any contributor shall be liable for any direct, indirect, incidental, special, punitive, or consequential damages arising from the use of or inability to use the Software, including but not limited to data loss, device damage, network failures, business interruption, lost profits, or any resulting legal dispute, even if advised of the possibility of such damages.'**
+  /// **'To the maximum extent permitted by law, the developers and all contributors are not liable for any direct, indirect, incidental, special, punitive or consequential damages arising from the use of or inability to use the software, including data loss, device damage, network failure, business interruption, lost profits or related legal disputes, even if advised of the possibility.'**
   String get disclaimerLiabilityContent;
 
   /// No description provided for @disclaimerPrivacyTitle.
   ///
   /// In en, this message translates to:
-  /// **'Data collection and privacy'**
+  /// **'Privacy and data'**
   String get disclaimerPrivacyTitle;
 
   /// No description provided for @disclaimerPrivacyContent.
   ///
   /// In en, this message translates to:
-  /// **'The Software does not collect or upload your subscription URLs, node details, configuration content, visited websites, connection records, traffic content, or logs. This data stays on your device and the developers have no access to it.\n\nThe Software only reaches the network when you use a feature that needs it, such as fetching the subscription URL you provided when updating a profile, or contacting GitHub when checking for updates.\n\nThe Software includes no analytics or crash reporting service on any platform.'**
+  /// **'The software does not collect or upload your subscription URLs, node details, configuration content, visited websites, connection records, traffic content or logs. This data stays on your device and the developers cannot access it.\n\nIt only reaches the network when you use a feature, such as fetching a subscription you provided or checking for updates on GitHub.\n\nNo analytics or crash-reporting services are integrated on any platform.'**
   String get disclaimerPrivacyContent;
 
   /// No description provided for @disclaimerLicenseTitle.
@@ -2433,31 +2441,31 @@ abstract class AppLocalizations {
   /// No description provided for @disclaimerLicenseContent.
   ///
   /// In en, this message translates to:
-  /// **'The Software is open source under the GPL-3.0 license. Under that license you may run, study, modify, and distribute it; when you distribute the Software or a modified version, you must provide its source code under GPL-3.0 as well and keep the original copyright notices.\n\nThird-party components in the Software, including the Clash.Meta core, follow their own licenses. The original authors are not responsible for any problem arising from versions modified or distributed by others.'**
+  /// **'The software is open source under GPL-3.0. You may run, study, modify and distribute it under that license; when distributing the software or a modified version, you must provide the source code under GPL-3.0 as well and keep the original copyright notices.\n\nThird-party components such as the Clash.Meta core follow their own licenses. Problems caused by a modified or distributed version are unrelated to the original authors.'**
   String get disclaimerLicenseContent;
 
   /// No description provided for @disclaimerChangesTitle.
   ///
   /// In en, this message translates to:
-  /// **'Changes to this statement'**
+  /// **'Changes'**
   String get disclaimerChangesTitle;
 
   /// No description provided for @disclaimerChangesContent.
   ///
   /// In en, this message translates to:
-  /// **'This statement may be revised in later releases; each release carries the version that applies to it.'**
+  /// **'This statement may be revised with releases; the version bundled with each release applies.'**
   String get disclaimerChangesContent;
 
   /// No description provided for @disclaimerAcceptTitle.
   ///
   /// In en, this message translates to:
-  /// **'Relation to the open-source license'**
+  /// **'Relation to the GPL'**
   String get disclaimerAcceptTitle;
 
   /// No description provided for @disclaimerAcceptContent.
   ///
   /// In en, this message translates to:
-  /// **'This statement explains the nature, risks, and responsibilities of using the Software. It is not an additional term beyond GPL-3.0 and does not limit any right that license grants you, including to run, copy, modify, and distribute the Software. Where the two differ, GPL-3.0 prevails.'**
+  /// **'This statement explains the nature, risks and responsibilities of the software. It is not an additional term beyond GPL-3.0 and does not limit any right granted by that license, including running, copying, modifying and distributing. Where the two differ, GPL-3.0 prevails.'**
   String get disclaimerAcceptContent;
 
   /// No description provided for @disclaimerRestateTitle.
@@ -2919,7 +2927,7 @@ abstract class AppLocalizations {
   /// No description provided for @advancedConfig.
   ///
   /// In en, this message translates to:
-  /// **'Advanced configuration'**
+  /// **'Advanced settings'**
   String get advancedConfig;
 
   /// No description provided for @addRule.
@@ -7529,6 +7537,24 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Conditions on one field match any of them, on different fields all.'**
   String get httpConditionTip;
+
+  /// No description provided for @feedback.
+  ///
+  /// In en, this message translates to:
+  /// **'Report an issue'**
+  String get feedback;
+
+  /// No description provided for @modifiedBy.
+  ///
+  /// In en, this message translates to:
+  /// **'Modified by Xihuan520'**
+  String get modifiedBy;
+
+  /// No description provided for @forkNotice.
+  ///
+  /// In en, this message translates to:
+  /// **'This app is a modified version of FlClash by chen08209, licensed under GPL-3.0. Copyright in the Clash.Meta core, icons and other third-party components belongs to their respective authors. The modified source is published on GitHub.'**
+  String get forkNotice;
 }
 
 class _AppLocalizationsDelegate
@@ -7542,6 +7568,7 @@ class _AppLocalizationsDelegate
 
   @override
   bool isSupported(Locale locale) => <String>[
+    'ar',
     'en',
     'es',
     'fr',
@@ -7558,6 +7585,8 @@ class _AppLocalizationsDelegate
 AppLocalizations lookupAppLocalizations(Locale locale) {
   // Lookup logic when only language code is specified.
   switch (locale.languageCode) {
+    case 'ar':
+      return AppLocalizationsAr();
     case 'en':
       return AppLocalizationsEn();
     case 'es':

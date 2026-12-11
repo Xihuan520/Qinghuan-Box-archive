@@ -60,6 +60,7 @@ class AboutView extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final appLocalizations = context.appLocalizations;
+    final colorScheme = context.colorScheme;
     final isLoading = ref.watch(loadingProvider(LoadingTag.checkUpdate));
     final badgeRowHeight = _GlyphBadge.rowHeightOf(context);
     return Scaffold(
@@ -132,10 +133,10 @@ class AboutView extends ConsumerWidget {
                 label: 'github.com/chen08209/Clash.Meta',
               ),
               _buildLinkItem(
-                glyph: AppGlyphs.send,
-                title: 'Telegram',
-                url: 'https://t.me/FlClash',
-                label: 't.me/FlClash',
+                glyph: AppGlyphs.compose,
+                title: appLocalizations.feedback,
+                url: 'https://github.com/$repository/issues',
+                label: 'github.com/$repository/issues',
               ),
             ],
           ),
@@ -163,6 +164,17 @@ class AboutView extends ConsumerWidget {
                   subtitle: Text(appLocalizations.appIconDesign),
                 ),
             ],
+          ),
+          const SizedBox(height: 16),
+          Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 12),
+            child: Text(
+              appLocalizations.forkNotice,
+              textAlign: TextAlign.center,
+              style: AppTextStyle.caption1
+                  .of(context)
+                  .copyWith(color: colorScheme.onSurfaceVariant, height: 1.6),
+            ),
           ),
         ],
       ),
@@ -227,6 +239,11 @@ class _AboutHero extends StatelessWidget {
               ),
               _Pill(
                 label: 'GPL-3.0',
+                color: context.raisedSurfaceLevel.colorOf(colorScheme),
+                foregroundColor: colorScheme.onSurfaceVariant,
+              ),
+              _Pill(
+                label: appLocalizations.modifiedBy,
                 color: context.raisedSurfaceLevel.colorOf(colorScheme),
                 foregroundColor: colorScheme.onSurfaceVariant,
               ),
