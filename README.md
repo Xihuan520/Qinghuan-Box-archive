@@ -1,16 +1,16 @@
 <div align="center">
 
-<img src="assets/images/icon.png" alt="QingHuan Box" width="88">
+<img src="assets/images/icon.png" alt="Qinghuan Box" width="88">
 
-# QingHuan Box
+# Qinghuan Box
 
 A multi-platform proxy client based on the mihomo (Clash.Meta) core. Simple to use, open source and ad-free.
 
 **English** · [简体中文](README_zh_CN.md)
 
-[![Release](https://img.shields.io/github/v/release/Xihuan520/FlClash?style=flat-square&label=release)](https://github.com/Xihuan520/FlClash/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/Xihuan520/FlClash/total?style=flat-square&logo=github)](https://github.com/Xihuan520/FlClash/releases)
-[![License](https://img.shields.io/github/license/Xihuan520/FlClash?style=flat-square)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/Xihuan520/Qinghuan-Box?style=flat-square&label=release)](https://github.com/Xihuan520/Qinghuan-Box/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/Xihuan520/Qinghuan-Box/total?style=flat-square&logo=github)](https://github.com/Xihuan520/Qinghuan-Box/releases)
+[![License](https://img.shields.io/github/license/Xihuan520/Qinghuan-Box?style=flat-square)](LICENSE)
 
 [Download](#download) · [Changelog](CHANGELOG.md) · [Build from source](#build-from-source)
 
@@ -18,7 +18,7 @@ A multi-platform proxy client based on the mihomo (Clash.Meta) core. Simple to u
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="snapshots/preview-dark.png">
-  <img alt="QingHuan Box real-device UI: dashboard, proxies and toolbox" src="snapshots/preview.png" width="100%">
+  <img alt="Qinghuan Box real-device UI: dashboard, proxies and toolbox" src="snapshots/preview.png" width="100%">
 </picture>
 
 ## Features
@@ -35,7 +35,7 @@ A multi-platform proxy client based on the mihomo (Clash.Meta) core. Simple to u
 
 ## Download
 
-Get the latest build from [GitHub Releases](https://github.com/Xihuan520/FlClash/releases/latest).
+Get the latest build from [GitHub Releases](https://github.com/Xihuan520/Qinghuan-Box/releases/latest).
 
 | Platform | Packages | Notes |
 | --- | --- | --- |
@@ -86,8 +86,8 @@ You need [Flutter](https://docs.flutter.dev/get-started/install) 3.50 (release b
 [Go](https://go.dev/dl/) 1.27 and [Rust](https://www.rust-lang.org/) via rustup. Each desktop platform builds on its own host; Android builds anywhere.
 
 ```bash
-git clone --recursive https://github.com/Xihuan520/FlClash.git
-cd FlClash
+git clone --recursive https://github.com/Xihuan520/Qinghuan-Box.git
+cd Qinghuan-Box
 flutter pub get
 dart run tool/package.dart android   # or windows, macos, linux
 ```
@@ -109,12 +109,12 @@ This software is a network proxy tool only. It does not provide any proxy nodes,
 
 ## Support
 
-Report bugs and request features on [GitHub Issues](https://github.com/Xihuan520/FlClash/issues).
+Report bugs and request features on [GitHub Issues](https://github.com/Xihuan520/Qinghuan-Box/issues).
 
-<a href="https://star-history.com/#Xihuan520/FlClash&Date">
+<a href="https://star-history.com/#Xihuan520/Qinghuan-Box&Date">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=Xihuan520/FlClash&type=Date&theme=dark">
-    <img alt="Star history" src="https://api.star-history.com/svg?repos=Xihuan520/FlClash&type=Date" width="640">
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=Xihuan520/Qinghuan-Box&type=Date&theme=dark">
+    <img alt="Star history" src="https://api.star-history.com/svg?repos=Xihuan520/Qinghuan-Box&type=Date" width="640">
   </picture>
 </a>
 

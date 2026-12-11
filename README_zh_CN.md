@@ -2,15 +2,15 @@
 
 <img src="assets/images/icon.png" alt="清欢盒子" width="88">
 
-# 清欢盒子 QingHuan Box
+# 清欢盒子 Qinghuan Box
 
 基于 mihomo（Clash.Meta）内核的多平台代理客户端，简单易用，开源无广告。
 
 **简体中文** · [English](README.md)
 
-[![Release](https://img.shields.io/github/v/release/Xihuan520/FlClash?style=flat-square&label=release)](https://github.com/Xihuan520/FlClash/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/Xihuan520/FlClash/total?style=flat-square&logo=github)](https://github.com/Xihuan520/FlClash/releases)
-[![License](https://img.shields.io/github/license/Xihuan520/FlClash?style=flat-square)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/Xihuan520/Qinghuan-Box?style=flat-square&label=release)](https://github.com/Xihuan520/Qinghuan-Box/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/Xihuan520/Qinghuan-Box/total?style=flat-square&logo=github)](https://github.com/Xihuan520/Qinghuan-Box/releases)
+[![License](https://img.shields.io/github/license/Xihuan520/Qinghuan-Box?style=flat-square)](LICENSE)
 
 [下载](#下载) · [更新日志](CHANGELOG.md) · [从源码构建](#从源码构建)
 
@@ -35,7 +35,7 @@
 
 ## 下载
 
-从 [GitHub Releases](https://github.com/Xihuan520/FlClash/releases/latest) 获取最新版本。
+从 [GitHub Releases](https://github.com/Xihuan520/Qinghuan-Box/releases/latest) 获取最新版本。
 
 | 平台 | 安装包 | 说明 |
 | --- | --- | --- |
@@ -86,8 +86,8 @@ adb shell am start -a com.follow.clash.action.TOGGLE
 以及通过 rustup 安装的 [Rust](https://www.rust-lang.org/)。桌面端需在对应系统上构建，Android 可在任意系统构建。
 
 ```bash
-git clone --recursive https://github.com/Xihuan520/FlClash.git
-cd FlClash
+git clone --recursive https://github.com/Xihuan520/Qinghuan-Box.git
+cd Qinghuan-Box
 flutter pub get
 dart run tool/package.dart android   # 或 windows、macos、linux
 ```
@@ -109,12 +109,12 @@ dart run tool/package.dart android   # 或 windows、macos、linux
 
 ## 支持
 
-问题反馈与功能建议请提交到 [GitHub Issues](https://github.com/Xihuan520/FlClash/issues)。
+问题反馈与功能建议请提交到 [GitHub Issues](https://github.com/Xihuan520/Qinghuan-Box/issues)。
 
-<a href="https://star-history.com/#Xihuan520/FlClash&Date">
+<a href="https://star-history.com/#Xihuan520/Qinghuan-Box&Date">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=Xihuan520/FlClash&type=Date&theme=dark">
-    <img alt="Star history" src="https://api.star-history.com/svg?repos=Xihuan520/FlClash&type=Date" width="640">
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=Xihuan520/Qinghuan-Box&type=Date&theme=dark">
+    <img alt="Star history" src="https://api.star-history.com/svg?repos=Xihuan520/Qinghuan-Box&type=Date" width="640">
   </picture>
 </a>
 
