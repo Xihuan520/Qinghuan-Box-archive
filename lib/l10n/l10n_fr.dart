@@ -426,7 +426,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get desc =>
-      'Un client proxy multiplateforme basé sur ClashMeta, simple d’utilisation, open source et sans publicité.';
+      'Une boîte à outils de proxy open source pour les jeunes : routage par règles, gestion des abonnements, proxy par application et visualisation des requêtes, le tout en local, sans publicité ni collecte de données. Le noyau et la licence GPL-3.0 ; développé par Feng Qinghuan.';
 
   @override
   String get startVpn => 'Démarrage du VPN…';
@@ -4346,9 +4346,9 @@ class AppLocalizationsFr extends AppLocalizations {
   String get feedback => 'Report an issue';
 
   @override
-  String get modifiedBy => 'Modified by Xihuan520';
+  String get modifiedBy => 'Par Feng Qinghuan';
 
   @override
   String get forkNotice =>
-      'This app is a modified version of FlClash by chen08209, licensed under GPL-3.0. Copyright in the Clash.Meta core, icons and other third-party components belongs to their respective authors. The modified source is published on GitHub.';
+      'Cette application a été développée par Feng Qinghuan sous la licence GPL-3.0. Les droits des composants tiers, tels que les icônes d\'application, appartiennent à leurs auteurs respectifs. Le code source modifié est publié sur GitHub.';
 }

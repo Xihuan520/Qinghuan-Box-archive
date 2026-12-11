@@ -128,7 +128,7 @@
   "project": "プロジェクト",
   "core": "コア",
   "tabAnimation": "タブアニメーション",
-  "desc": "ClashMetaベースのマルチプラットフォーム対応プロキシクライアント。シンプルで使いやすく、オープンソースで広告もありません。",
+  "desc": "若者向けのオープンソース代理ツールボックス：ルール振り分け、サブスクリプション管理、アプリごとのプロキシ、リクエストの可視化をすべてローカルで実行。広告なし、データ収集なし。コアと GPL-3.0 ライセンス、開発者：Feng Qinghuan（风清欢）。",
   "startVpn": "VPNを起動しています…",
   "stopVpn": "VPNを停止しています…",
   "localNetworkDeniedTip": "ローカルネットワークの権限が拒否されたため gvisor スタックを使用します。LAN にはアクセスできません。",
@@ -1238,6 +1238,6 @@
   "httpConditionValuesIn": "現在のリクエストの{field}",
   "httpConditionTip": "同じフィールドの条件はいずれか一つ、異なるフィールドの条件はすべてに一致します。",
   "feedback": "Report an issue",
-  "modifiedBy": "Modified by Xihuan520",
-  "forkNotice": "This app is a modified version of FlClash by chen08209, licensed under GPL-3.0. Copyright in the Clash.Meta core, icons and other third-party components belongs to their respective authors. The modified source is published on GitHub."
+  "modifiedBy": "Feng Qinghuan",
+  "forkNotice": "本アプリは Feng Qinghuan（风清欢）によって GPL-3.0 ライセンスのもと開発されました。アプリアイコンなどのサードパーティコンポーネントの著作権は各所有者に帰属します。変更後のソースコードは GitHub で公開されています。"
 }

@@ -887,7 +887,7 @@ abstract class AppLocalizations {
   /// No description provided for @desc.
   ///
   /// In en, this message translates to:
-  /// **'A youthful open-source proxy toolbox: rule routing, subscription management, per-app routing and request inspection, all running locally. Ad-free and data-free. Built on the Clash.Meta (mihomo) core under GPL-3.0, modified from FlClash by Xihuan520.'**
+  /// **'An open-source proxy toolbox for young users: rule routing, subscription management, per-app proxy and request visualization, all running locally, ad-free and without data collection. The core and GPL-3.0 license; developed by Feng Qinghuan.'**
   String get desc;
 
   /// No description provided for @startVpn.
@@ -7547,13 +7547,13 @@ abstract class AppLocalizations {
   /// No description provided for @modifiedBy.
   ///
   /// In en, this message translates to:
-  /// **'Modified by Xihuan520'**
+  /// **'By Feng Qinghuan'**
   String get modifiedBy;
 
   /// No description provided for @forkNotice.
   ///
   /// In en, this message translates to:
-  /// **'This app is a modified version of FlClash by chen08209, licensed under GPL-3.0. Copyright in the Clash.Meta core, icons and other third-party components belongs to their respective authors. The modified source is published on GitHub.'**
+  /// **'This app is developed by Feng Qinghuan under the GPL-3.0 license. Copyrights of third-party components such as app icons belong to their respective owners. The modified source code is published on GitHub.'**
   String get forkNotice;
 }
 

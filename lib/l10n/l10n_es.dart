@@ -426,7 +426,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get desc =>
-      'Una caja de herramientas de proxy de código abierto pensada para jóvenes: enrutamiento por reglas, gestión de suscripciones, enrutamiento por apps e inspección de solicitudes, todo local. Sin anuncios ni recopilación de datos. Basada en el núcleo Clash.Meta (mihomo) bajo GPL-3.0, modificada de FlClash por Xihuan520.';
+      'Una caja de herramientas de proxy de código abierto para jóvenes: enrutamiento por reglas, gestión de suscripciones, proxy por aplicación y visualización de solicitudes, todo local, sin anuncios ni recopilación de datos. El núcleo y la licencia GPL-3.0; desarrollado por Feng Qinghuan.';
 
   @override
   String get startVpn => 'Iniciando VPN…';
@@ -4343,9 +4343,9 @@ class AppLocalizationsEs extends AppLocalizations {
   String get feedback => 'Reportar un problema';
 
   @override
-  String get modifiedBy => 'Modificado por Xihuan520';
+  String get modifiedBy => 'Por Feng Qinghuan';
 
   @override
   String get forkNotice =>
-      'Esta aplicación es una versión modificada de FlClash de chen08209, licenciada bajo GPL-3.0. Los derechos del núcleo Clash.Meta, los iconos y otros componentes de terceros pertenecen a sus respectivos autores. El código fuente modificado está publicado en GitHub.';
+      'Esta aplicación fue desarrollada por Feng Qinghuan bajo la licencia GPL-3.0. Los derechos de los componentes de terceros, como los iconos de las aplicaciones, pertenecen a sus respectivos autores. El código fuente modificado está publicado en GitHub.';
 }

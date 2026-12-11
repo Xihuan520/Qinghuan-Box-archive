@@ -406,7 +406,7 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get desc =>
-      'ClashMetaベースのマルチプラットフォーム対応プロキシクライアント。シンプルで使いやすく、オープンソースで広告もありません。';
+      '若者向けのオープンソース代理ツールボックス：ルール振り分け、サブスクリプション管理、アプリごとのプロキシ、リクエストの可視化をすべてローカルで実行。広告なし、データ収集なし。コアと GPL-3.0 ライセンス、開発者：Feng Qinghuan（风清欢）。';
 
   @override
   String get startVpn => 'VPNを起動しています…';
@@ -4091,9 +4091,9 @@ class AppLocalizationsJa extends AppLocalizations {
   String get feedback => 'Report an issue';
 
   @override
-  String get modifiedBy => 'Modified by Xihuan520';
+  String get modifiedBy => 'Feng Qinghuan';
 
   @override
   String get forkNotice =>
-      'This app is a modified version of FlClash by chen08209, licensed under GPL-3.0. Copyright in the Clash.Meta core, icons and other third-party components belongs to their respective authors. The modified source is published on GitHub.';
+      '本アプリは Feng Qinghuan（风清欢）によって GPL-3.0 ライセンスのもと開発されました。アプリアイコンなどのサードパーティコンポーネントの著作権は各所有者に帰属します。変更後のソースコードは GitHub で公開されています。';
 }

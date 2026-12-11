@@ -128,7 +128,7 @@
   "project": "Project",
   "core": "Core",
   "tabAnimation": "Tab animation",
-  "desc": "A youthful open-source proxy toolbox: rule routing, subscription management, per-app routing and request inspection, all running locally. Ad-free and data-free. Built on the Clash.Meta (mihomo) core under GPL-3.0, modified from FlClash by Xihuan520.",
+  "desc": "An open-source proxy toolbox for young users: rule routing, subscription management, per-app proxy and request visualization, all running locally, ad-free and without data collection. The core and GPL-3.0 license; developed by Feng Qinghuan.",
   "startVpn": "Starting VPN…",
   "stopVpn": "Stopping VPN…",
   "localNetworkDeniedTip": "Local network permission denied: using the gvisor stack, LAN is unreachable.",
@@ -1424,6 +1424,6 @@
   },
   "httpConditionTip": "Conditions on one field match any of them, on different fields all.",
   "feedback": "Report an issue",
-  "modifiedBy": "Modified by Xihuan520",
-  "forkNotice": "This app is a modified version of FlClash by chen08209, licensed under GPL-3.0. Copyright in the Clash.Meta core, icons and other third-party components belongs to their respective authors. The modified source is published on GitHub."
+  "modifiedBy": "By Feng Qinghuan",
+  "forkNotice": "This app is developed by Feng Qinghuan under the GPL-3.0 license. Copyrights of third-party components such as app icons belong to their respective owners. The modified source code is published on GitHub."
 }

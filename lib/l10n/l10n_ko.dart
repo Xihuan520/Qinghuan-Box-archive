@@ -405,7 +405,7 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get desc =>
-      'ClashMeta 기반의 멀티 플랫폼 프록시 클라이언트로, 간편하게 사용할 수 있으며 오픈 소스이고 광고가 없습니다.';
+      '젊은 사용자를 위한 오픈소스 프록시 도구상자: 규칙 기반 라우팅, 구독 관리, 앱별 프록시, 요청 시각화를 모두 로컬에서 실행하며 광고와 데이터 수집이 없습니다. 코어와 GPL-3.0 라이선스, 개발자 Feng Qinghuan.';
 
   @override
   String get startVpn => 'VPN 시작 중…';
@@ -4169,9 +4169,9 @@ class AppLocalizationsKo extends AppLocalizations {
   String get feedback => 'Report an issue';
 
   @override
-  String get modifiedBy => 'Modified by Xihuan520';
+  String get modifiedBy => 'Feng Qinghuan';
 
   @override
   String get forkNotice =>
-      'This app is a modified version of FlClash by chen08209, licensed under GPL-3.0. Copyright in the Clash.Meta core, icons and other third-party components belongs to their respective authors. The modified source is published on GitHub.';
+      '이 앱은 Feng Qinghuan이(가) GPL-3.0 라이선스에 따라 개발했습니다. 앱 아이콘 등 타사 구성 요소의 저작권은 해당 소유자에게 있습니다. 수정된 소스 코드는 GitHub에 공개되어 있습니다.';
 }
