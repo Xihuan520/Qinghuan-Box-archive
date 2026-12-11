@@ -1,72 +1,78 @@
 <div align="center">
 
-<img src="assets/images/icon.png" alt="清欢盒子" width="88">
+<img src="assets/images/icon.png" alt="Qinghuan Box" width="96">
 
-# 清欢盒子 Qinghuan Box
+# Qinghuan Box（清欢盒子）
 
-基于 mihomo（Clash.Meta）内核的多平台代理客户端，简单易用，开源无广告。
+**一款为年轻人打造的开源本地代理工具箱**
+规则分流 · 订阅管理 · 应用分流 · 请求可视化
+全部在本地运行，无广告、不收集数据
 
-**简体中文** · [English](README.md)
+**简体中文** · [English](README.md) · [Español](README_es.md) · [Русский](README_ru.md) · [العربية](README_ar.md) · [Français](README_fr.md) · [日本語](README_ja.md) · [한국어](README_ko.md)
 
 [![Release](https://img.shields.io/github/v/release/Xihuan520/Qinghuan-Box?style=flat-square&label=release)](https://github.com/Xihuan520/Qinghuan-Box/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/Xihuan520/Qinghuan-Box/total?style=flat-square&logo=github)](https://github.com/Xihuan520/Qinghuan-Box/releases)
 [![License](https://img.shields.io/github/license/Xihuan520/Qinghuan-Box?style=flat-square)](LICENSE)
 
-[下载](#下载) · [更新日志](CHANGELOG.md) · [从源码构建](#从源码构建)
+[下载](#下载) · [安装说明](#安装说明) · [使用指南](#使用指南) · [从源码构建](#从源码构建) · [免责声明](#免责声明)
 
 </div>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="snapshots/preview-dark.png">
-  <img alt="清欢盒子真机界面：仪表盘、代理节点与工具箱" src="snapshots/preview.png" width="100%">
+  <img alt="Qinghuan Box 真机界面：仪表盘、代理节点与工具箱" src="snapshots/preview.png" width="100%">
 </picture>
 
-## 功能
+## 简介
 
-- **一个应用覆盖 Android、Windows、macOS 和 Linux**，桌面端同时提供 x64 与 ARM64 版本。
-- **mihomo（Clash.Meta）内核**：规则分流、代理组、延迟测试、系统代理与 TUN 模式。
-- **配置管理**：通过订阅链接或文件导入配置，内置编辑器，支持覆写脚本以及自定义规则、代理和代理组。
-- **实时查看**连接、请求、DNS 查询和日志。
-- **Material You 设计**：支持动态取色、浅色与深色主题、连续曲率圆角，布局随屏幕自适应。
-- **备份与恢复**：通过 WebDAV 或本地文件。
-- **平台细节**：Android 快捷设置磁贴、分应用代理；桌面端托盘菜单与全局快捷键。
-- **多语言**：中文、English、Русский、Español、العربية 可在设置中切换。
-- **开源无广告**，以 GPL-3.0 协议发布。
+Qinghuan Box（清欢盒子）是一款开源的本地代理工具箱，基于 GPL-3.0 协议发布，由作者**风清欢**维护。
+
+软件提供规则分流、订阅管理、应用分流、请求可视化等功能，全部配置与数据均保存在用户设备本地，无广告、不收集任何隐私数据，也不含用户追踪或数据分析模块。
+
+> 本软件**不提供任何代理节点、订阅链接或网络接入服务**，订阅与节点需自行向服务商购买获取。
+
+## 功能特性
+
+- **规则分流**：支持按域名、IP、GeoIP、GeoSite 等规则智能分流，可切换规则 / 全局 / 直连模式。
+- **订阅管理**：支持订阅链接导入、更新、多配置切换，内置配置编辑器与覆写脚本。
+- **应用分流**：可按应用单独设置代理策略（Android 分应用代理）。
+- **请求可视化**：实时查看连接、请求、DNS 查询与日志，便于排查问题。
+- **多协议支持**：基于 mihomo（Clash.Meta）内核，支持常见代理协议与 UDP / QUIC 转发。
+- **备份恢复**：支持本地文件与 WebDAV 备份。
+- **多语言**：简体中文、English、Español、Русский、العربية、Français、日本語、한국어；阿拉伯语完整支持 RTL 从右到左布局。
+- **本地优先**：所有数据保存在本机，不上传、不追踪、无广告。
 
 ## 下载
 
-从 [GitHub Releases](https://github.com/Xihuan520/Qinghuan-Box/releases/latest) 获取最新版本。
+前往 [GitHub Releases](https://github.com/Xihuan520/Qinghuan-Box/releases) 下载最新版本。
 
-| 平台 | 安装包 | 说明 |
+| 平台 | 当前发布 | 说明 |
 | --- | --- | --- |
-| Android | `arm64`（arm64-v8a）、`armv7`（armeabi-v7a）、`amd64`（x86_64）三种 APK | 绝大多数手机选 `arm64` |
-| Windows 10 及以上 | 安装版（`.exe`）或便携版（`.zip`），分 x64 与 ARM64 | 骁龙等 ARM 架构笔记本选 ARM64 |
-| macOS 12 及以上 | DMG，分 Apple Silicon 与 Intel | 首次打开如被拦截，见下方说明 |
-| Linux | `.deb`、`.rpm` 和 AppImage，分 x64 与 ARM64 | 托盘依赖见下方说明 |
+| Android | `Qinghuan-Box-0.9.5-arm64-ar.apk`（arm64-v8a） | 绝大多数手机选择 arm64 版本 |
+| Windows / macOS / Linux | 可从源码自行构建 | 桌面端构建方式见下方说明 |
 
-**macOS 首次打开**
+> 本包使用 debug 签名。若手机已安装其他签名的 Qinghuan Box / FlClash，需先卸载旧版（签名不同无法覆盖安装）。
 
-应用未经 Apple 公证，首次打开可能被系统拦截。拖入“应用程序”后运行
-`xattr -dr com.apple.quarantine /Applications/FlClash*.app`，或在“系统设置 > 隐私与安全性”中选择“仍要打开”。
+## 安装说明
 
-**Linux 托盘图标**
+1. 下载对应架构的 APK 并安装，安装时需允许「未知来源应用」。
+2. 首次启动会展示**免责声明**，需阅读并同意；部分版本还需复述一句确认语。
+3. 进入后在「配置」中导入自己的订阅或节点，即可在仪表盘开启代理。
+4. 已在 vivo iQOO 7（Android 12）真机完成安装、覆盖升级与多语言切换验证。
 
-托盘图标基于 StatusNotifierItem。KDE Plasma、XFCE 与多数面板可直接显示；GNOME 需安装 AppIndicator and KStatusNotifierItem Support 扩展。
+- 包名：`com.follow.clash.dev`
+- versionName：`0.9.5`
+- versionCode：`2026121202`
 
-**无人值守环境**
+## 使用指南
 
-首次启动需接受免责声明。在容器等无界面环境中，可设置环境变量
-`FLCLASH_ACCEPT_DISCLAIMER=1` 自动接受。
-
-## 使用
-
-**通过链接导入配置。** 打开下面格式的链接即可导入订阅，`clashmeta://`、`flclash://` 协议同样可用。
+**通过链接导入配置。** 支持 `clash://install-config?url=<URL 编码后的订阅链接>` 等唤起方式。
 
 ```text
 clash://install-config?url=<经过 URL 编码的订阅链接>
 ```
 
-**Android 自动化。** 可通过 Tasker、MacroDroid 等应用启动以下 Action：
+**Android 自动化。** 可通过 Tasker、MacroDroid 等应用发送以下 Action：
 
 ```text
 com.follow.clash.action.START
@@ -74,7 +80,7 @@ com.follow.clash.action.STOP
 com.follow.clash.action.TOGGLE
 ```
 
-也可以通过 adb 触发：
+也可通过 adb 触发：
 
 ```bash
 adb shell am start -a com.follow.clash.action.TOGGLE
@@ -82,8 +88,7 @@ adb shell am start -a com.follow.clash.action.TOGGLE
 
 ## 从源码构建
 
-需要 [Flutter](https://docs.flutter.dev/get-started/install) 3.50（正式构建使用 3.50.1）、[Go](https://go.dev/dl/) 1.27，
-以及通过 rustup 安装的 [Rust](https://www.rust-lang.org/)。桌面端需在对应系统上构建，Android 可在任意系统构建。
+需要 [Flutter](https://docs.flutter.dev/get-started/install) 3.50、[Go](https://go.dev/dl/) 1.27 与 [Rust](https://www.rust-lang.org/)（通过 rustup 安装）。Android 可在任意系统构建，桌面端需在对应系统上构建。
 
 ```bash
 git clone --recursive https://github.com/Xihuan520/Qinghuan-Box.git
@@ -92,32 +97,39 @@ flutter pub get
 dart run tool/package.dart android   # 或 windows、macos、linux
 ```
 
-安装包输出到 `dist/`，Go 内核与 Rust 库会在 Flutter 构建过程中一并编译。
-
-| 平台 | 额外依赖 |
-| --- | --- |
-| Android | 带 NDK 的 Android SDK；加 `--arch arm64` 只构建单个 ABI |
-| Windows | GCC（MinGW-w64）与 [Inno Setup](https://jrsoftware.org/isinfo.php) 6 |
-| macOS | Xcode 与 Node.js |
-| Linux | Debian/Ubuntu 构建依赖与 appimagetool |
-
-更多参数可运行 `dart run tool/package.dart --help` 查看。
+Android 构建产物位于 `build/app/outputs/flutter-apk/`。Go 内核与 Rust 库会在 Flutter 构建过程中一并编译。
 
 ## 免责声明
 
-本软件仅为网络代理工具，不提供任何代理节点、订阅或网络接入服务，也不为第三方服务的可用性、安全性或内容负责。请遵守所在地区的法律法规，自行承担使用风险。
+1. Qinghuan Box 是一款开源的本地代理工具箱，基于开源内核开发，遵循 GPL-3.0 协议，由作者风清欢维护。
+2. 本软件不提供任何代理节点、订阅链接或网络接入服务，订阅与节点需自行向服务商购买获取。
+3. 用户应遵守所在地区的法律法规，合理合规使用本软件，不得用于任何非法用途。
+4. 订阅链接、节点信息、规则文件、图标、外观皮肤等第三方内容由第三方提供，本软件不保证其合法性、准确性、安全性与完整性。
+5. 本软件按「现状」提供，不附带任何明示或暗示的担保；在法律允许的最大范围内，作者不对因使用本软件造成的直接或间接损害承担责任。
+6. 所有配置、订阅、规则等数据均保存在用户设备本地，由用户自行管理；第三方代理服务商的隐私政策由其自行负责。
 
-## 支持
+> 首次启动时以应用内展示的完整免责声明为准。
 
-问题反馈与功能建议请提交到 [GitHub Issues](https://github.com/Xihuan520/Qinghuan-Box/issues)。
+## 隐私与数据
 
-<a href="https://star-history.com/#Xihuan520/Qinghuan-Box&Date">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=Xihuan520/Qinghuan-Box&type=Date&theme=dark">
-    <img alt="Star history" src="https://api.star-history.com/svg?repos=Xihuan520/Qinghuan-Box&type=Date" width="640">
-  </picture>
-</a>
+本软件不会上传用户的任何隐私数据，所有配置、订阅、规则均保存在设备本地。软件不含用户追踪或数据分析模块。
 
-## 许可证
+## 反馈与支持
 
-本项目以 [GPL-3.0 协议](LICENSE)开源。
+如遇到问题，可在 [GitHub Issues](https://github.com/Xihuan520/Qinghuan-Box/issues) 提交（需仓库开启 Issues），或在 Release 页面留言。反馈时建议附上：设备型号、Android 版本、应用版本号、复现步骤与相关日志（注意脱敏订阅链接与节点信息）。
+
+## 开源许可与致谢
+
+本项目遵循 [GPL-3.0 许可证](LICENSE) 开源。
+
+- 本软件基于 GPL-3.0 开源软件构建，相关源码版权声明保留在各源文件头部与 `LICENSE` 文件中。
+- 内置的 mihomo（Clash.Meta）内核及其他开源组件，其版权归各自原作者所有。
+- 应用图标等第三方素材的版权归原作者所有。
+
+## 作者
+
+风清欢（GitHub：[Xihuan520](https://github.com/Xihuan520)）
+
+---
+
+如果这个项目对你有帮助，欢迎点一个 Star ⭐。
