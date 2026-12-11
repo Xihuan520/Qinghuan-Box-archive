@@ -16,7 +16,10 @@ A multi-platform proxy client based on the mihomo (Clash.Meta) core. Simple to u
 
 </div>
 
-> Screenshots will be replaced with QingHuan Box branded images.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="snapshots/preview-dark.png">
+  <img alt="QingHuan Box real-device UI: dashboard, proxies and toolbox" src="snapshots/preview.png" width="100%">
+</picture>
 
 ## Features
 
