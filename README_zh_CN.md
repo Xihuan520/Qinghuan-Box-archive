@@ -16,7 +16,10 @@
 
 </div>
 
-> 截图待替换为“清欢盒子”品牌界面。
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="snapshots/preview-dark.png">
+  <img alt="清欢盒子真机界面：仪表盘、代理节点与工具箱" src="snapshots/preview.png" width="100%">
+</picture>
 
 ## 功能
 
